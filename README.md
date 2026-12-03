@@ -121,10 +121,3 @@ python visualize.py --run outputs/resnet18_pretrained_basic --gradcam   # Grad-C
 ├── requirements.txt
 └── outputs/               # 实验产物(六组实验结果已随仓库提供)
 ```
-
-## 6. 常见问题
-
-- **显存不足(OOM)**:`--batch-size 64` 减半;预训练模型在 224 分辨率下显存占用约 4-5GB
-- **首次运行较慢**:需下载 CIFAR-10 与 ImageNet 预训练权重,之后会缓存
-- **Windows 下 DataLoader 报错**:确认用 `python train.py` 直接运行(脚本已做多进程保护)
-- **结果不可复现检查**:确认每次实验都用默认 `--seed 42`
