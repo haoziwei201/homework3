@@ -1,0 +1,29 @@
+{
+  "model": "resnet18_pretrained",
+  "aug": "basic",
+  "epochs": 15,
+  "batch_size": 128,
+  "lr": 0.01,
+  "wd": 0.0001,
+  "image_size": 224,
+  "label_smoothing": 0.1,
+  "patience": 10,
+  "seed": 42,
+  "num_workers": 2,
+  "data_root": "./data",
+  "out": "./outputs",
+  "fresh": false,
+  "class_names": [
+    "airplane",
+    "automobile",
+    "bird",
+    "cat",
+    "deer",
+    "dog",
+    "frog",
+    "horse",
+    "ship",
+    "truck"
+  ],
+  "best_val_acc": 0.9644
+}

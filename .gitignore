@@ -1,0 +1,17 @@
+# 课程发布的原始作业 PDF(非本人产出,不入库)
+当代人工智能作业三.pdf
+
+# 数据集与 Python 缓存(约 350MB,不入库;放置方法见 cifar10_project/README.md)
+cifar10_project/data/
+__pycache__/
+*.pyc
+
+# 模型权重(单个约 4~45MB;指标与图表等结果文件均已提交,权重可按 README 重新训练得到)
+*.pth
+
+# 冒烟测试中间产物
+cifar10_project/outputs_smoke/
+
+# 系统杂项
+.DS_Store
+Thumbs.db

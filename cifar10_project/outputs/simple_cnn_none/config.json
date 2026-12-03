@@ -1,0 +1,29 @@
+{
+  "model": "simple_cnn",
+  "aug": "none",
+  "epochs": 60,
+  "batch_size": 128,
+  "lr": 0.05,
+  "wd": 0.0005,
+  "image_size": 32,
+  "label_smoothing": 0.1,
+  "patience": 10,
+  "seed": 42,
+  "num_workers": 2,
+  "data_root": "./data",
+  "out": "./outputs",
+  "fresh": false,
+  "class_names": [
+    "airplane",
+    "automobile",
+    "bird",
+    "cat",
+    "deer",
+    "dog",
+    "frog",
+    "horse",
+    "ship",
+    "truck"
+  ],
+  "best_val_acc": 0.889
+}
