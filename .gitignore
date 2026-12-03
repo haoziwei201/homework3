@@ -1,8 +1,8 @@
 # 课程发布的原始作业 PDF(非本人产出,不入库)
 当代人工智能作业三.pdf
 
-# 数据集与 Python 缓存(约 350MB,不入库;放置方法见 cifar10_project/README.md)
-cifar10_project/data/
+# 数据集与 Python 缓存(约 350MB,不入库;放置方法见 README.md)
+data/
 __pycache__/
 *.pyc
 
@@ -10,17 +10,16 @@ __pycache__/
 *.pth
 
 # 冒烟测试中间产物
-cifar10_project/outputs_smoke/
+outputs_smoke/
 
 # 系统杂项
 .DS_Store
 Thumbs.db
 
-# 本地备份副本,不入库
+# 报告与其生成脚本、笔记、备份副本(随坚果云单独提交,不入本仓库)
+generate_report3.py
 generate_report3 - 副本.py
 generate_report3 copy.py
-作业三实验报告1.0.pdf
-README.md
-generate_report3.py
-作业三内容整理.md
 作业三实验报告.pdf
+作业三实验报告1.0.pdf
+作业三内容整理.md

@@ -34,7 +34,7 @@ python -c "import torch; print(torch.__version__, torch.cuda.is_available())"
 
 ## 2. 数据集(手动下载,脚本不联网下载数据)
 
-把手动下载的 `cifar-10-python.tar.gz` 放到 `cifar10_project/data/` 目录下即可,
+把手动下载的 `cifar-10-python.tar.gz` 放到 `data/` 目录下即可,
 首次运行时脚本会自动解压并校验完整性(无需手动解压)。
 
 注意:与数据集无关,首次训练 `resnet18_pretrained` 时会自动下载 ImageNet 预训练权重
@@ -42,7 +42,7 @@ python -c "import torch; print(torch.__version__, torch.cuda.is_available())"
 
 ## 3. 复现实验
 
-所有命令在项目目录(`cifar10_project/`)下执行,建议用 cmd 或 PowerShell。
+所有命令在本项目根目录(即仓库根目录)下执行,建议用 cmd 或 PowerShell。
 
 ### 3.0 一键跑全部实验(推荐)
 
@@ -109,7 +109,7 @@ python visualize.py --run outputs/resnet18_pretrained_basic --gradcam   # Grad-C
 ## 5. 目录结构
 
 ```
-cifar10_project/
+.
 ├── data.py                # 数据下载、划分与增强策略
 ├── models/
 │   ├── simple_cnn.py      # 自设计 VGG 风格 CNN(含 BN + Dropout)
@@ -119,7 +119,7 @@ cifar10_project/
 ├── visualize.py           # 曲线 / 误分类样本 / Grad-CAM
 ├── run_experiments.py     # 一键跑全部实验(支持断点重跑)
 ├── requirements.txt
-└── outputs/               # 实验产物(运行后生成)
+└── outputs/               # 实验产物(六组实验结果已随仓库提供)
 ```
 
 ## 6. 常见问题
