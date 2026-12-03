@@ -32,9 +32,9 @@ python -c "import torch; print(torch.__version__, torch.cuda.is_available())"
 六组实验(训练 + 测试集评估 + 全部图表生成)在该环境下总耗时约 2.5 小时,
 其中 32x32 输入的各组约 5~11 分钟/组,224x224 的预训练微调组约 14~103 分钟/组。
 
-## 2. 数据集(手动下载,脚本不联网下载数据)
+## 2. 数据集
 
-把手动下载的 `cifar-10-python.tar.gz` 放到 `data/` 目录下即可,
+把`cifar-10-python.tar.gz` 放到自建的 `data/` 目录下即可,
 首次运行时脚本会自动解压并校验完整性(无需手动解压)。
 
 注意:与数据集无关,首次训练 `resnet18_pretrained` 时会自动下载 ImageNet 预训练权重
@@ -42,7 +42,7 @@ python -c "import torch; print(torch.__version__, torch.cuda.is_available())"
 
 ## 3. 复现实验
 
-所有命令在本项目根目录(即仓库根目录)下执行,建议用 cmd 或 PowerShell。
+所有命令在本项目根目录(即仓库根目录)下执行。
 
 ### 3.0 一键跑全部实验(推荐)
 
